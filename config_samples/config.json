@@ -1,0 +1,11 @@
+{
+  "targets": [
+    { "path": "./sample_dir", "recursive": true }
+  ],
+  "attributes": ["size", "permissions", "owner", "sha256", "mtime"],
+  "exclude": ["*.tmp", "**/cache/**"],
+  "backup_dir": "./backups",
+  "alert": { "webhook": null, "email": null },
+  "scan_interval": 60,
+  "grace_period_seconds": 2
+}
